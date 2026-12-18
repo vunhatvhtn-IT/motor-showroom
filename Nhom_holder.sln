@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37314.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "Nhom_holder", "..\..\", "{90605644-D27A-E734-5BAA-D657430EF598}"
+	ProjectSection(WebsiteProperties) = preProject
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.8"
+		Debug.AspNetCompiler.VirtualPath = "/localhost_64639"
+		Debug.AspNetCompiler.PhysicalPath = "..\..\..\Nhom_holder\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_64639\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/localhost_64639"
+		Release.AspNetCompiler.PhysicalPath = "..\..\..\Nhom_holder\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_64639\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		VWDPort = "64639"
+		SlnRelativePath = "..\..\..\Nhom_holder\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{90605644-D27A-E734-5BAA-D657430EF598}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90605644-D27A-E734-5BAA-D657430EF598}.Debug|Any CPU.Build.0 = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {36ECBEDD-1465-4ECD-872A-8FBD39A6C8CB}
+	EndGlobalSection
+EndGlobal

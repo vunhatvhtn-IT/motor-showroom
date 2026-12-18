@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Danh Sách Xe - Motor Showroom</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="css/menu.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/trangsanpham.css" />
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="trangchu.html"><i class="fa fa-motorcycle"></i> MOTOR SHOWROOM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link " href="trangchu.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="sanpham.html">Các dòng xe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="khuyenmai.html">Khuyến mãi</a></li>
+                    <li class="nav-item"><a class="nav-link " href="lienhe.html">Liên hệ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tìm hiểu thêm.html">Bảo dưỡng xe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dangkythanhvien.html">Đăng ký thành viên VIP</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dangnhap.html">Đăng nhập</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dangky.html">Đăng ký</a></li>
+                </ul>
+                <form class="d-flex me-2">
+                    <input class="form-control form-control-sm" type="search" placeholder="Tìm kiếm tên xe...">
+                </form>
+                <a class="btn btn-sm btn-light" href="giohang.html"><i class="fa fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ------------------ MENU DANH MỤC ------------------ -->
+    <!-- ------------------ SLIDE / BANNER ------------------ -->
+    <div id="bannerCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+        <!-- Chỉ số (dấu chấm) -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            <button type="button" data-bs-target="#bannerCarousel" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        </div>
+
+        <!-- Ảnh slide -->
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="4000">
+                <img src="images/slide1.jpg" class="d-block w-100 img-fluid" alt="Banner 1">
+            </div>
+            <div class="carousel-item" data-bs-interval="4000">
+                <img src="images/slide2.jpg" class="d-block w-100 img-fluid" alt="Banner 2">
+            </div>
+            <div class="carousel-item" data-bs-interval="4000">
+                <img src="images/slide3.jpg" class="d-block w-100 img-fluid" alt="Banner 3">
+            </div>
+
+            <div class="carousel-item" data-bs-interval="4000">
+                <img src="images/slide4.png" class="d-block w-100 img-fluid" alt="Banner 4">
+            </div>
+
+            <div class="carousel-item" data-bs-interval="4000">
+                <img src="images/slide5.png" class="d-block w-100 img-fluid" alt="Banner 5">
+            </div>
+            <!-- Nút điều hướng trái phải -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Trước</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Sau</span>
+            </button>
+        </div>
+    </div>
+    <h1 class="text-center">---Tất cả dòng xe---</h1>
+    <div class="layout">
+        <div class="product-container">
+            <!-- product-box -->
+            <!-- Sản phẩm 1 -->
+            <div class="product-box">
+                <!-- Ảnh và thông tin sản phẩm -->
+                <a href="sp1.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_1.png" alt="Honda Vision 2023" />
+                    </div>
+                    <div class="product-info">
+                        <h3>Honda Vision 2023</h3>
+                        <p>Thanh lịch, siêu tiết kiệm xăng.</p>
+                        <div class="price">
+                            <p class="new">32.000.000 đ</p>
+                            <del>35.000.000 đ</del>
+                        </div>
+                    </div>
+                </a>
+                <!-- Hai nút chức năng -->
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Honda Vision 2023', 32000000, 'images/sanpham_1.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Honda Vision 2023', 32000000, 'images/sanpham_1.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+
+            <!-- Sản phẩm 2 -->
+            <div class="product-box">
+                <a href="sp2.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_2.png" alt="Yamaha Exciter 155 VVA">
+                    </div>
+                    <div class="product-info">
+                        <h3>Yamaha Exciter 155 VVA</h3>
+                        <p>Côn tay thể thao, bứt tốc mạnh mẽ.</p>
+                        <div class="price">
+                            <p class="new">48.000.000 đ</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Yamaha Exciter 155 VVA', 48000000, 'images/sanpham_2.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Yamaha Exciter 155 VVA', 48000000, 'images/sanpham_2.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 3 -->
+            <div class="product-box">
+                <a href="sp3.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_3.png" alt="Honda SH 150i Cao Cấp">
+                    </div>
+                    <div class="product-info">
+                        <h3>Honda SH 150i Cao Cấp</h3>
+                        <p>Đẳng cấp Châu Âu, vận hành êm ái.</p>
+                        <div class="price">
+                            <del>105.000.000 đ</del>
+                            <p class="new">98.500.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Honda SH 150i Cao Cấp', 98500000, 'images/sanpham_3.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Honda SH 150i Cao Cấp', 98500000, 'images/sanpham_3.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 4 -->
+            <div class="product-box">
+                <a href="sp4.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_4.png" alt="Honda Lead 125 Đặc Biệt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Honda Lead 125 Đặc Biệt</h3>
+                        <p>Cốp siêu rộng, tiện ích vượt trội.</p>
+                        <div class="price">
+                            <del>45.000.000 ₫</del>
+                            <p class="new">42.500.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Honda Lead 125 Đặc Biệt', 42500000, 'images/sanpham_4.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Honda Lead 125 Đặc Biệt', 42500000, 'images/sanpham_4.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 5 -->
+            <div class="product-box">
+                <a href="sp5.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_5.png" alt="Yamaha Grande Hybrid">
+                    </div>
+                    <div class="product-info">
+                        <h3>Yamaha Grande Hybrid</h3>
+                        <p>Động cơ Hybrid trợ lực, nhẹ nhàng.</p>
+                        <div class="price">
+                            <del>51.000.000 đ</del>
+                            <p class="new">49.000.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Yamaha Grande Hybrid', 49000000, 'images/sanpham_5.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Yamaha Grande Hybrid', 49000000, 'images/sanpham_5.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 6 -->
+            <div class="product-box">
+                <a href="sp6.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_6.png" alt="Honda Air Blade 160 ABS">
+                    </div>
+                    <div class="product-info">
+                        <h3>Honda Air Blade 160 ABS</h3>
+                        <p>Uy lực thể thao, bứt tốc mạnh mẽ.</p>
+                        <div class="price">
+                            <del>60.000.000 ₫</del>
+                            <p class="new">56.000.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Honda Air Blade 160 ABS', 56000000, 'images/sanpham_6.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Honda Air Blade 160 ABS', 56000000, 'images/sanpham_6.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 7 -->
+            <div class="product-box">
+                <a href="sp7.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_7.png" alt="Vespa Sprint 125 ABS">
+                    </div>
+                    <div class="product-info">
+                        <h3>Vespa Sprint 125 ABS</h3>
+                        <p>Thiết kế cổ điển, đậm chất Ý.</p>
+                        <div class="price">
+                            <del>84.000.000 ₫</del>
+                            <p class="new">82.000.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Vespa Sprint 125 ABS', 82000000, 'images/sanpham_7.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Vespa Sprint 125 ABS', 82000000, 'images/sanpham_7.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 8 -->
+            <div class="product-box">
+                <a href="sp8.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_8.png" alt="Yamaha NVX 155 VVA">
+                    </div>
+                    <div class="product-info">
+                        <h3>Yamaha NVX 155 VVA</h3>
+                        <p>Hầm hố nam tính, kết nối Y-Connect.</p>
+                        <div class="price">
+                            <del>57.000.000 ₫</del>
+                            <p class="new">55.000.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Yamaha NVX 155 VVA', 55000000, 'images/sanpham_8.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Yamaha NVX 155 VVA', 55000000, 'images/sanpham_8.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 9 -->
+            <div class="product-box">
+                <a href="sp9.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_9.png" alt="Honda Winner X Đặc Biệt">
+                    </div>
+                    <div class="product-info">
+                        <h3>Honda Winner X Đặc Biệt</h3>
+                        <p>Động cơ DOHC 6 số, bứt tốc đỉnh cao.</p>
+                        <div class="price">
+                            <del>48.000.000 ₫</del>
+                            <p class="new">46.000.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Honda Winner X Đặc Biệt', 46000000, 'images/sanpham_9.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Honda Winner X Đặc Biệt', 46000000, 'images/sanpham_9.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 10 -->
+            <div class="product-box">
+                <a href="sp10.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_10.png" alt="Piaggio Liberty 125">
+                    </div>
+                    <div class="product-info">
+                        <h3>Piaggio Liberty 125</h3>
+                        <p>Cá tính, năng động, an toàn ABS.</p>
+                        <div class="price">
+                            <del>42.000.000 ₫</del>
+                            <p class="new">39.500.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Piaggio Liberty 125', 39500000, 'images/sanpham_10.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Piaggio Liberty 125', 39500000, 'images/sanpham_10.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 11 -->
+            <div class="product-box">
+                <a href="sp11.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_11.png" alt="Honda SH Mode 125">
+                    </div>
+                    <div class="product-info">
+                        <h3>Honda SH Mode 125</h3>
+                        <p>Sành điệu, thanh lịch cho phái nữ.</p>
+                        <div class="price">
+                            <del>65.000.000 ₫</del>
+                            <p class="new">63.500.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Honda SH Mode 125', 63500000, 'images/sanpham_11.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Honda SH Mode 125', 63500000, 'images/sanpham_11.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 12 -->
+            <div class="product-box">
+                <a href="sp12.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_12.png" alt="Yamaha Janus 125">
+                    </div>
+                    <div class="product-info">
+                        <h3>Yamaha Janus 125</h3>
+                        <p>Trẻ trung, linh hoạt trong đô thị.</p>
+                        <div class="price">
+                            <del>30.000.000 ₫</del>
+                            <p class="new">28.500.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Yamaha Janus 125', 28500000, 'images/sanpham_12.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Yamaha Janus 125', 28500000, 'images/sanpham_12.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 13 -->
+            <div class="product-box">
+                <a href="sp13.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_13.png" alt="Honda Vario 160">
+                    </div>
+                    <div class="product-info">
+                        <h3>Honda Vario 160</h3>
+                        <p>Phong cách thể thao, động cơ uy lực.</p>
+                        <div class="price">
+                            <del>55.000.000 ₫</del>
+                            <p class="new">51.990.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Honda Vario 160', 51990000, 'images/sanpham_13.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Honda Vario 160', 51990000, 'images/sanpham_13.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 14 -->
+            <div class="product-box">
+                <a href="sp14.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_14.png" alt="Vespa Primavera 125">
+                    </div>
+                    <div class="product-info">
+                        <h3>Vespa Primavera 125</h3>
+                        <p>Biểu tượng thời trang Ý vượt thời gian.</p>
+                        <div class="price">
+                            <del>82.000.000 ₫</del>
+                            <p class="new">79.000.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Vespa Primavera 125', 79000000, 'images/sanpham_14.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Vespa Primavera 125', 79000000, 'images/sanpham_14.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 15 -->
+            <div class="product-box">
+                <a href="sp15.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_15.png" alt="Yamaha FreeGo 125">
+                    </div>
+                    <div class="product-info">
+                        <h3>Yamaha FreeGo 125</h3>
+                        <p>Tiện lợi, tối đa hóa không gian trải nghiệm.</p>
+                        <div class="price">
+                            <del>33.000.000 ₫</del>
+                            <p class="new">30.500.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Yamaha FreeGo 125', 30500000, 'images/sanpham_15.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Yamaha FreeGo 125', 30500000, 'images/sanpham_15.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 16 -->
+            <div class="product-box">
+                <a href="sp16.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_16.png" alt="Honda PCX 160">
+                    </div>
+                    <div class="product-info">
+                        <h3>Honda PCX 160</h3>
+                        <p>Trường phái thiết kế Cruiser sang trọng.</p>
+                        <div class="price">
+                            <del>92.000.000 ₫</del>
+                            <p class="new">89.000.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Honda PCX 160', 89000000, 'images/sanpham_16.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Honda PCX 160', 89000000, 'images/sanpham_16.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 17 -->
+            <div class="product-box">
+                <a href="sp17.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_17.png" alt="Suzuki Burgman 125">
+                    </div>
+                    <div class="product-info">
+                        <h3>Suzuki Burgman 125</h3>
+                        <p>Bền bỉ, cảm giác lái thể thao vững chắc.</p>
+                        <div class="price">
+                            <del>52.000.000 ₫</del>
+                            <p class="new">49.500.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Suzuki Burgman 125', 49500000, 'images/sanpham_17.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Suzuki Burgman 125', 49500000, 'images/sanpham_17.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 18 -->
+            <div class="product-box">
+                <a href="sp18.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_18.png" alt="Honda Super Cub C125">
+                    </div>
+                    <div class="product-info">
+                        <h3>Honda Super Cub C125</h3>
+                        <p>Huyền thoại hồi sinh, cổ điển sang trọng.</p>
+                        <div class="price">
+                            <del>90.000.000 ₫</del>
+                            <p class="new">86.990.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Honda Super Cub C125', 86990000, 'images/sanpham_18.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Honda Super Cub C125', 86990000, 'images/sanpham_18.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 19 -->
+            <div class="product-box">
+                <a href="sp19.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_19.png" alt="Yamaha MT-15">
+                    </div>
+                    <div class="product-info">
+                        <h3>Yamaha MT-15</h3>
+                        <p>Naked bike thể thao, làm chủ đường phố.</p>
+                        <div class="price">
+                            <del>72.000.000 ₫</del>
+                            <p class="new">69.000.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Yamaha MT-15', 69000000, 'images/sanpham_19.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Yamaha MT-15', 69000000, 'images/sanpham_19.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 20 -->
+            <div class="product-box">
+                <a href="sp20.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_20.png" alt="Honda CBR150R">
+                    </div>
+                    <div class="product-info">
+                        <h3>Honda CBR150R</h3>
+                        <p>Sportbike 150cc linh hoạt và siêu uy lực.</p>
+                        <div class="price">
+                            <del>75.000.000 ₫</del>
+                            <p class="new">72.500.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Honda CBR150R', 72500000, 'images/sanpham_20.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Honda CBR150R', 72500000, 'images/sanpham_20.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 21 -->
+            <div class="product-box">
+                <a href="sp21.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_21.png" alt="Piaggio Medley 150">
+                    </div>
+                    <div class="product-info">
+                        <h3>Piaggio Medley 150</h3>
+                        <p>Tối ưu không gian, công nghệ phanh đỉnh cao.</p>
+                        <div class="price">
+                            <p class="new">95.000.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Piaggio Medley 150', 95000000, 'images/sanpham_21.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Piaggio Medley 150', 95000000, 'images/sanpham_21.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 22 -->
+            <div class="product-box">
+                <a href="sp22.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_22.png" alt="Yamaha R15 V4">
+                    </div>
+                    <div class="product-info">
+                        <h3>Yamaha R15 V4</h3>
+                        <p>Gen siêu mô tô, thiết kế khí động học.</p>
+                        <div class="price">
+                            <del>82.000.000 ₫</del>
+                            <p class="new">78.000.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Yamaha R15 V4', 78000000, 'images/sanpham_22.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Yamaha R15 V4', 78000000, 'images/sanpham_22.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 23 -->
+            <div class="product-box">
+                <a href="sp23.html" class="product-link">
+                    <div class="product-image">
+                        <img src="images/sanpham_23.png" alt="Honda Future 125 FI">
+                    </div>
+                    <div class="product-info">
+                        <h3>Honda Future 125 FI</h3>
+                        <p>Tiết kiệm nhiên liệu, bền bỉ qua năm tháng.</p>
+                        <div class="price">
+                            <del>33.000.000 ₫</del>
+                            <p class="new">31.000.000 ₫</p>
+                        </div>
+                    </div>
+                </a>
+                <div class="product-buttons">
+                    <button class="btn-add-cart add-cart"
+                            onclick="themVaoGio('Honda Future 125 FI', 31000000, 'images/sanpham_23.png')">
+                        Thêm vào giỏ hàng
+                    </button>
+                    <button class="btn-buy-now "
+                            onclick="buyNow('Honda Future 125 FI', 31000000, 'images/sanpham_23.png')">
+                        Mua ngay
+                    </button>
+                </div>
+            </div>
+            <!-- Sản phẩm 24 -->
+        </div>
+    </div>
+    <footer>
+        © 2026 Motor Showroom • <i class="fa fa-motorcycle"></i> Uy Tín – Chất Lượng – Bền Bỉ
+    </footer>
+    <script src="js/add_cart.js"></script>
+    <script src="js/sanpham_nhanvien.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/trangthai_taikhoan.js"></script>
+</body>
+</html>

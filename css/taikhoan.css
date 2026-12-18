@@ -1,0 +1,6 @@
+body { background:#f6f2ee; }
+.auth-card { max-width: 520px; margin: 48px auto; border:0; border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,.08); }
+.auth-title { color:#4b2e1e; font-weight:700; }
+.auth-note { font-size:14px; color:#6b7280; }
+.btn-brown { background:#4b2e1e; color:#fff; border:none; }
+.btn-brown:hover { background:#6b3e2a; color:#fff; }

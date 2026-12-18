@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <title>Đăng nhập tài khoản - Motor Showroom</title>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/menu.css" rel="stylesheet">
+    <link href="css/taikhoan.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="trangchu.html"><i class="fa fa-motorcycle"></i> MOTOR SHOWROOM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon" style="filter:invert(1)"></span></button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="trangchu.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sanpham.html">Các dòng xe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="khuyenmai.html">Khuyến mãi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lienhe.html">Liên hệ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tìm hiểu thêm.html">Bảo dưỡng xe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dangkythanhvien.html">Đăng ký thành viên VIP</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="dangnhap.html">Đăng nhập</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dangky.html">Đăng ký</a></li>
+                </ul>
+                <a class="btn btn-sm btn-light" href="giohang.html"><i class="fa fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </nav>
+    <main class="container">
+        <div class="card auth-card">
+            <div class="card-body p-4">
+                <h2 class="auth-title text-center mb-3">Đăng nhập tài khoản</h2>
+                <p class="auth-note text-center">Vui lòng đăng nhập để sử dụng dịch vụ</p>
+                <form id="login-form">
+                    <div class="mb-3"><label class="form-label">Email</label><input id="login-email" type="email" class="form-control" required></div>
+                    <div class="mb-3"><label class="form-label">Mật khẩu</label><input id="login-password" type="password" class="form-control" required></div>
+                    <button class="btn btn-brown w-100" type="submit">Đăng nhập</button>
+                </form>
+                <p class="mt-3 text-center">Khách hàng chưa có tài khoản? <a href="dangky.html">Đăng ký tại đây</a></p>
+            </div>
+        </div>
+    </main>
+    <footer class="text-center py-3">© 2026 Motor Showroom • Uy Tín – Chất Lượng – Bền Bỉ</footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/taikhoan.js"></script>
+    <script src="js/trangthai_taikhoan.js"></script>
+</body>
+</html>

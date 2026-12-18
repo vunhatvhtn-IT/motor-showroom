@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tìm hiểu thêm - Motor Showroom</title>
+
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="css/trangchu.css" rel="stylesheet" />
+
+    <style>
+        :root {
+            --brown: #4b2e1e;
+            --light: #f6f2ee;
+        }
+
+        body {
+            background: var(--light);
+            font-family: "Segoe UI", sans-serif;
+            line-height: 1.7;
+            color: #333;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: var(--brown);
+        }
+
+            .navbar .navbar-brand,
+            .navbar .nav-link {
+                color: #fff !important;
+            }
+
+                .navbar .nav-link:hover {
+                    color: #ffd17b !important;
+                }
+
+                .navbar .nav-link.active {
+                    color: #000 !important;
+                    font-weight: 800 !important;
+                    text-decoration: underline !important;
+                    text-decoration-thickness: 2px;
+                    text-underline-offset: 4px;
+                }
+
+        /* HERO */
+        .hero {
+            background-image: url('images/change1.jpg'); /* Đổi thành ảnh xưởng dịch vụ/xe máy */
+            background-size: cover;
+            background-position: center;
+            background-color: #371e1e;
+            color: #fff;
+            height: 380px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+            /* Lớp phủ đen mờ để dễ đọc chữ trên ảnh nền */
+            .hero::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: rgba(0, 0, 0, 0.5);
+                z-index: 1;
+            }
+
+            .hero > * {
+                z-index: 2;
+            }
+
+            .hero h1 {
+                font-weight: 700;
+                font-size: 2.5rem;
+                text-transform: uppercase;
+            }
+
+            .hero p {
+                margin-top: 8px;
+                font-size: 1.1rem;
+            }
+
+        /* SECTION */
+        .section {
+            background: #fff;
+            border-radius: 12px;
+            padding: 32px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        h2, h3 {
+            color: var(--brown);
+            font-weight: 700;
+        }
+
+        /* IMAGE STYLE */
+        .section img {
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .btn-light {
+            background-color: #4b2e1e;
+            color: #fff;
+            border: none;
+        }
+
+            .btn-light:hover {
+                background-color: #6b3e2a;
+                color: #fff;
+            }
+
+        /* FOOTER */
+        footer {
+            background: #4b2e1e;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="trangchu.html"><i class="fa fa-motorcycle"></i> MOTOR SHOWROOM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="trangchu.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sanpham.html">Các dòng xe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="khuyenmai.html">Khuyến mãi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lienhe.html">Liên hệ</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="tìm hiểu thêm.html">Bảo dưỡng xe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dangkythanhvien.html">Đăng ký thành viên VIP</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dangnhap.html">Đăng nhập</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dangky.html">Đăng ký</a></li>
+                </ul>
+                <form class="d-flex me-2">
+                    <input class="form-control form-control-sm" type="search" placeholder="Tìm kiếm tên xe...">
+                </form>
+                <a class="btn btn-sm btn-light" href="giohang.html"><i class="fa fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Dịch Vụ Bảo Dưỡng Chuyên Nghiệp</h1>
+        <p>An tâm tận hưởng mọi hành trình cùng đội ngũ kỹ thuật viên chuẩn hãng.</p>
+    </section>
+
+    <div class="container my-5">
+
+        <div class="section">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h2>Tại sao chọn bảo dưỡng tại Motor Showroom?</h2>
+                    <p>
+                        Motor Showroom tự hào là đại lý ủy quyền cung cấp dịch vụ bảo trì, bảo dưỡng xe máy theo tiêu chuẩn 5 sao. Chúng tôi cam kết sử dụng <strong>100% phụ tùng chính hãng</strong>, dầu nhớt chuyên dụng và hệ thống máy móc chuẩn đoán lỗi hiện đại nhất hiện nay.
+                    </p>
+                    <p>
+                        Với đội ngũ kỹ thuật viên giàu kinh nghiệm, xế yêu của bạn sẽ được chăm sóc toàn diện từ động cơ, hệ thống phanh, lốp đến vệ sinh buồng đốt, giúp xe luôn bốc như mới và kéo dài tuổi thọ.
+                    </p>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <img src="images/new2.jpg" alt="Dịch vụ bảo dưỡng" class="img-fluid">
+                </div>
+            </div>
+        </div>
+
+        <div class="section text-center">
+            <h2>Quy trình bảo dưỡng tiêu chuẩn 3 bước</h2>
+            <p class="text-muted mb-4">Minh bạch, nhanh chóng và tận tâm.</p>
+
+            <div class="row justify-content-center g-4">
+                <div class="col-md-4">
+                    <div class="border rounded-3 p-3 h-100 bg-light">
+                        <div class="fw-bold text-white bg-success rounded-circle d-inline-block px-3 py-1 mb-2">1</div>
+                        <h5 class="fw-bold" style="color:#4b2e1e;">Đặt lịch hẹn online</h5>
+                        <p class="small mb-0">
+                            Truy cập <a href="lienhe.html">TẠI ĐÂY</a> để chọn khung giờ phù hợp. Tiết kiệm thời gian, không cần xếp hàng chờ đợi tại cửa hàng.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="border rounded-3 p-3 h-100 bg-light">
+                        <div class="fw-bold text-white bg-success rounded-circle d-inline-block px-3 py-1 mb-2">2</div>
+                        <h5 class="fw-bold" style="color:#4b2e1e;">Kiểm tra & Báo giá</h5>
+                        <p class="small mb-0">
+                            Kỹ thuật viên tiến hành kiểm tra tổng quát 21 hạng mục miễn phí, sau đó tư vấn các phụ tùng cần thay thế và báo giá minh bạch trước khi làm.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="border rounded-3 p-3 h-100 bg-light">
+                        <div class="fw-bold text-white bg-success rounded-circle d-inline-block px-3 py-1 mb-2">3</div>
+                        <h5 class="fw-bold" style="color:#4b2e1e;">Bảo dưỡng & Bàn giao</h5>
+                        <p class="small mb-0">
+                            Thực hiện bảo dưỡng với máy móc hiện đại. Cuối cùng, rửa xe miễn phí, kiểm tra chạy thử và bàn giao xe an toàn cho khách hàng.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <img src="images/new1.jpg" alt="Xưởng dịch vụ Motor Showroom" class="img-fluid rounded shadow-sm">
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-3 mb-lg-0 text-center">
+                    <img src="images/new3.jpg" alt="Ưu đãi thành viên" class="img-fluid">
+                </div>
+                <div class="col-lg-7">
+                    <h2>Đặc quyền thành viên & Khuyến mãi</h2>
+                    <p>
+                        Khi đăng ký làm thành viên tại hệ thống Motor Showroom, bạn sẽ nhận được vô vàn ưu đãi đặc quyền bảo vệ xế yêu mỗi tháng:
+                    </p>
+                    <ul>
+                        <li><strong class="text-danger">Miễn phí</strong> 100% công thay nhớt máy, nhớt láp định kỳ.</li>
+                        <li><strong class="text-danger">Giảm 10%</strong> khi thay lốp xe và ắc quy chính hãng.</li>
+                        <li><strong class="text-danger">Tặng Voucher 100.000đ</strong> nhân dịp sinh nhật khách hàng.</li>
+                        <li>Miễn phí kiểm tra phanh và vệ sinh kim phun xăng điện tử FI (khi mua gói VIP).</li>
+                        <li>Hỗ trợ cứu hộ xe máy 24/7 trong nội thành hoàn toàn miễn phí.</li>
+                    </ul>
+                    <a href="dangkythanhvien.html" class="btn btn-brown mt-3" style="background-color:var(--brown); color:white; padding: 10px 20px;">Đăng ký thành viên VIP ngay</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Motor Showroom • <i class="fa fa-motorcycle"></i> Uy Tín – Chất Lượng – Bền Bỉ
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/trangthai_taikhoan.js"></script>
+</body>
+</html>

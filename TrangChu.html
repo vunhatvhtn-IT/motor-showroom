@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Motor Showroom – Trang chủ</title>
+
+    <!-- Bootstrap -->
+    <link href="css/bootstrap.min.css" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="css/trangchu.css" rel="stylesheet" />
+</head>
+<body>
+    <!-- NAV -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="TrangChu.html"><i class="fa fa-motorcycle"></i> MOTOR SHOWROOM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon" style="filter:invert(1)"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link active" href="TrangChu.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sanpham.html">Các dòng xe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="khuyenmai.html">Khuyến mãi</a></li>
+                    <li class="nav-item"><a class="nav-link " href="lienhe.html">Liên hệ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tìm hiểu thêm.html">Bảo dưỡng xe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dangkythanhvien.html">Đăng ký thành viên VIP</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dangnhap.html">Đăng nhập</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dangky.html">Đăng ký</a></li>
+                </ul>
+                <form class="d-flex me-2">
+                    <input class="form-control form-control-sm" type="search" placeholder="Tìm kiếm tên xe...">
+                </form>
+                <a class="btn btn-sm btn-light" href="giohang.html"><i class="fa fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero" style="background-image: url('images/anhbiacocoontrangchu.jpg'); height: 380px; background-size: cover; background-position: center;">
+        <div class="hero-content">
+            <h1>Thế Giới Xe Máy</h1>
+            <p>Đa dạng các dòng xe chính hãng mới nhất</p>
+        </div>
+    </div>
+    <main>
+        <!-- INTRO -->
+        <div class="container intro mt-4">
+            <h2>Vì sao chọn Motor Showroom?</h2>
+            <p>
+                Hệ thống cửa hàng phân phối xe máy chính hãng hàng đầu, cam kết mang đến cho bạn những dòng xe chất lượng cao, dịch vụ bảo dưỡng chuyên nghiệp và chế độ hậu mãi tận tâm nhất.
+            </p>
+        </div>
+
+        <!-- PRODUCTS -->
+        <div class="container mt-5">
+            <h3 class="text-center mb-4" style="color:var(--brown);font-weight:700;">Các dòng xe nổi bật</h3>
+            <div class="row g-4">
+
+                <div class="col-md-3">
+                    <div class="product-card product-card-link" onclick="window.location.href='SP1.html'">
+                        <img src="images/sanpham3.jpg" alt="Honda Vision 2023">
+                        <div class="p-3">
+                            <h5>Honda Vision 2023</h5>
+                            <p class="small text-muted">Thanh lịch, tiết kiệm xăng</p>
+                            <p class="price">32.000.000đ</p>
+                            <button class="btn btn-brown w-100 btn-sm add-cart" onclick="event.stopPropagation(); themVaoGio('Honda Vision 2023', 32000000, 'images/sanpham3.jpg')">
+                                Thêm vào giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="product-card product-card-link" onclick="window.location.href='SP2.html'">
+                        <img src="images/hoahong.jpg" alt="Yamaha Exciter 155">
+                        <div class="p-3">
+                            <h5>Yamaha Exciter 155 VVA</h5>
+                            <p class="small text-muted">Bứt tốc, thể thao bứt phá</p>
+                            <p class="price">48.000.000đ</p>
+                            <button class="btn btn-brown w-100 btn-sm add-cart" onclick="event.stopPropagation(); themVaoGio('Yamaha Exciter 155 VVA', 48000000, 'images/hoahong.jpg')">
+                                Thêm vào giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="product-card product-card-link" onclick="window.location.href='Sp3.html'">
+                        <img src="images/tinhchatnghe.png" alt="Honda SH 150i">
+                        <div class="p-3">
+                            <h5>Honda SH 150i Cao Cấp</h5>
+                            <p class="small text-muted">Sang trọng, đẳng cấp Châu Âu</p>
+                            <p class="price">98.500.000đ</p>
+                            <button class="btn btn-brown w-100 btn-sm add-cart" onclick="event.stopPropagation(); themVaoGio('Honda SH 150i Cao Cấp', 98500000, 'images/tinhchatnghe.png')">
+                                Thêm vào giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="product-card product-card-link" onclick="window.location.href='SP6.html'">
+                        <img src="images/bodycafe.jpg" alt="Honda Air Blade 160">
+                        <div class="p-3">
+                            <h5>Honda Air Blade 160 ABS</h5>
+                            <p class="small text-muted">Mạnh mẽ, dẫn đầu xu thế</p>
+                            <p class="price">56.000.000đ</p>
+                            <button class="btn btn-brown w-100 btn-sm add-cart" onclick="event.stopPropagation(); themVaoGio('Honda Air Blade 160 ABS', 56000000, 'images/bodycafe.jpg')">
+                                Thêm vào giỏ
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        <br />
+        <div style="text-align: center;">
+            <strong style="text-transform: uppercase; font-size:40px;">Đối tác phân phối chính thức</strong>
+        </div>
+        <div class="container-cert">
+            <div class="box">
+                <img src="images/images1.png" alt="Honda Logo">
+                <h4 class="mt-3" style="font-family:Times New Roman,VNI-Times">Honda Việt Nam</h4>
+                <div class="sub-title">Đại lý ủy quyền HEAD</div>
+                <p>Hệ thống cửa hàng là đại lý phân phối ủy quyền chính thức các dòng xe tay ga, xe số và xe tay côn của Honda tại Việt Nam.</p>
+            </div>
+
+
+            <div class="box">
+                <img src="images/images2.jpg" alt="Yamaha Logo">
+                <h4 class="mt-3" style="font-family:Times New Roman,VNI-Times">Yamaha Motor</h4>
+                <div class="sub-title">Đại lý Yamaha Town</div>
+                <p>Cam kết phân phối 100% xe Yamaha chính hãng với đầy đủ các chính sách bảo hành, bảo dưỡng theo tiêu chuẩn toàn cầu.</p>
+            </div>
+
+
+            <div class="box">
+                <img src="images/images3.png" alt="Piaggio Logo">
+                <h4 class="mt-3" style="font-family:Times New Roman,VNI-Times">Piaggio & Vespa</h4>
+                <div class="sub-title">Nhà phân phối cao cấp</div>
+                <p>Đem đến trải nghiệm mua sắm dòng xe tay ga cao cấp mang đậm phong cách Ý với dịch vụ hỗ trợ cứu hộ tận nơi chu đáo.</p>
+            </div>
+            <div class="change1-banner position-relative text-center">
+                <img src="images/change1.jpg" class="img-fluid w-100" alt="Dịch vụ bảo dưỡng chuyên nghiệp">
+                <!-- NÚT ĐÃ ĐƯỢC FIX LINK TẠI ĐÂY -->
+                <a href="tìm hiểu thêm.html"
+                   class="btn btn-light text-dark position-absolute"
+                   style="bottom:18%; right:23%;
+                font-weight: 600;
+                font-size: 18px;
+                border-radius: 8px;
+                padding: 12px 40px;
+                box-shadow: 0 3px 8px rgba(0,0,0,0.15);background-color:white;color:black;">
+                    TÌM HIỂU THÊM
+                </a>
+            </div>
+            <div style="width:100%; padding:0;margin-top:30%">
+                <h1 style="font-family:Times New Roman,VNI-Times; color:#371e1e;padding:20px 0px">
+                    <i>Tin tức mới nhất:</i>
+                </h1>
+                <table style="width:100%; border-collapse:collapse; border-spacing:0; margin:0; padding:0;">
+                    <tr>
+                        <td style="padding:0; margin:0;">
+                            <img class="img-hover" width="500" height="400" src="images/new1.jpg" />
+                        </td>
+                        <td style="padding:0; margin:0;">
+                            <img class="hover" width="500" height="400" src="images/new2.jpg" />
+                        </td>
+                        <td style="padding:0; margin:0;">
+                            <img class="hover" width="500" height="400" src="images/new3.jpg" />
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="padding:0; margin:0; text-align:center;">
+                            <a href="#" target="_blank"></a>
+
+                            <strong style="font-size: 20px;">Khai trương showroom mới tại TP.HCM</strong>
+                            <p style="color:#8f9340; font-weight: bold;">Tin tức | 20.08.2026</p>
+                            <p style="color:grey">Chi nhánh mới được đầu tư trang thiết bị hiện đại đã chính thức khai trương, mang đến không gian trải nghiệm xe tuyệt vời.</p>
+                            <!-- NÚT TÌM HIỂU THÊM BÊN DƯỚI ĐÃ ĐƯỢC SỬA LINK -->
+                            <p><a href="tìm hiểu thêm.html" style="margin:0; padding:0; color:black; font-weight:bold;">Tìm hiểu thêm</a></p>
+
+                        </td>
+                        <td style="padding:0; margin:0; text-align:center;">
+                            <a href="#"></a>
+                            <strong style="font-size: 20px;">Chương trình bảo dưỡng xe miễn phí</strong>
+                            <p style="color:#8f9340; font-weight: bold;">Khuyến mãi | 10.06.2026</p>
+                            <p style="color:grey">Chăm sóc xế yêu cùng chương trình kiểm tra phanh, lốp và thay nhớt miễn phí cho khách hàng thành viên trong tháng này.</p>
+                            <!-- NÚT TÌM HIỂU THÊM BÊN DƯỚI ĐÃ ĐƯỢC SỬA LINK -->
+                            <p><a href="tìm hiểu thêm.html" style="margin:0; padding:0; color:black; font-weight:bold;">Tìm hiểu thêm</a></p>
+                        </td>
+                        <td style="padding:0; margin:0; text-align:center;">
+                            <a href="#"></a>
+                            <strong style="font-size: 20px;">Thu cũ đổi mới - Lên đời xe sang</strong>
+                            <p style="color:#8f9340;; font-weight: bold;">Sự kiện | 24.10.2026</p>
+                            <p style="color:grey">Nhằm tri ân khách hàng, hệ thống triển khai trợ giá thu mua xe cũ giá cao, hỗ trợ thủ tục nâng cấp lên xe mới nhanh chóng.</p>
+                            <!-- NÚT TÌM HIỂU THÊM BÊN DƯỚI ĐÃ ĐƯỢC SỬA LINK -->
+                            <p><a href="tìm hiểu thêm.html" style="margin:0; padding:0; color:black; font-weight:bold;">Tìm hiểu thêm</a></p>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="cuoitrang-section">
+                <div class="cuoitrang-left">
+                    <img src="images/cuoitrang.jpg" alt="">
+                </div>
+                <div class="cuoitrang-right">
+                    <div class="cuoitrang-title" style="font-family:Times New Roman,VNI-Times">Đăng ký để nhận thông tin khuyến mãi sớm nhất từ Motor Showroom</div>
+                    <div class="email-box">
+                        <input type="email" placeholder="Nhập địa chỉ email">
+                        <span>→</span>
+                    </div>
+                    <p style="font-size:14px; color:#777; margin-top:8px;">
+                        Đăng ký để nhận thông tin về các dòng xe mới ra mắt, dịch vụ bảo dưỡng và các ưu đãi hấp dẫn.
+                    </p>
+                    <div class="cuoitrang-columns">
+                        <div class="cuoitrang-col">
+                            <h4>Khách hàng & Hỗ trợ</h4>
+                            <a href="#">Mua trả góp</a>
+                            <a href="#">Bảng giá xe mới</a>
+                            <a href="#">Chính sách bảo hành</a>
+                            <a href="#">Phụ tùng chính hãng</a>
+                            <a href="#">Cứu hộ xe máy 24/7</a>
+                        </div>
+                        <div class="cuoitrang-col">
+                            <h4>Liên hệ</h4>
+                            <p>
+                                CÔNG TY TNHH MOTOR SHOWROOM<br>
+                                14D1, KHU PHỐ 1A, ĐƯỜNG QUỐC LỘ 1A, PHƯỜNG TÂN THỚI HIỆP, TP. HỒ CHÍ MINH, VIỆT NAM
+                            </p>
+                            <p>Email: SUPPORT@MOTORSHOWROOM.COM</p>
+                            <p>Hotline: 1900 1234</p>
+                            <a href="https://www.facebook.com/AndyVuOfficialPage/?locale=vi_VN">Facebook: MotorShowroomOfficial</a>
+                            <a href="https://www.instagram.com/andyvu167/">Instagram: @motorshowroom.vn</a>
+                            <a href="https://www.youtube.com/@AndyVu167">Youtube: Motor Showroom VN</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        © 2026 Motor Showroom • <i class="fa fa-motorcycle"></i> Uy Tín – Chất Lượng – Bền Bỉ
+    </footer>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/add_cart.js"></script>
+    <script src="js/trangthai_taikhoan.js"></script>
+</body>
+</html>

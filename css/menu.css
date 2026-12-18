@@ -1,0 +1,114 @@
+/*COPY css trang chủ*/
+/* NAVBAR */
+.navbar {
+    background: #4b2e1e;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+    .navbar .navbar-brand, .navbar .nav-link {
+        color: #fff;
+        transition: 0.3s;
+    }
+
+        .navbar .nav-link:hover {
+            color: #ffd17b;
+        }
+
+        .navbar .nav-link.active {
+            color: #000 !important;
+            font-weight: 800 !important;
+            text-decoration: underline !important;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 4px;
+        }
+/*giỏ hàng ne*/
+.btn-light {
+    background-color: #4b2e1e ; /* nâu Cocoon */
+    color: #fff ; /* icon màu trắng */
+    border: none;
+}
+
+    .btn-light:hover {
+        background-color: #6b3e2a; /* nâu sáng hơn khi hover */
+        color: #fff;
+    }
+
+html, body {
+    height: 100%; /* Chiếm toàn bộ chiều cao màn hình */
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1; /* Đẩy footer xuống đáy */
+}
+
+footer {
+    background: #7b4a31; /* nâu nhạt hơn */
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9rem;
+    margin-top: 40px;
+}
+
+
+/* Trạng thái đăng nhập khách hàng / avatar */
+.account-avatar-box {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    margin-left: 10px;
+}
+.account-avatar-btn {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 2px solid #ffd17b;
+    background: #fff4df;
+    color: #4b2e1e;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    cursor: pointer;
+    padding: 0;
+}
+.account-avatar-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.account-dropdown {
+    display: none;
+    position: absolute;
+    right: 0;
+    top: 46px;
+    min-width: 210px;
+    background: #fff;
+    color: #333;
+    border-radius: 12px;
+    box-shadow: 0 8px 22px rgba(0,0,0,.18);
+    padding: 12px;
+    z-index: 9999;
+}
+.account-avatar-box.open .account-dropdown { display: block; }
+.account-name { font-weight: 700; color: #4b2e1e; }
+.account-role { font-size: 13px; color: #777; margin-bottom: 8px; }
+.account-menu-link, .account-logout-btn {
+    width: 100%;
+    display: block;
+    border: 0;
+    background: transparent;
+    color: #4b2e1e;
+    text-align: left;
+    padding: 7px 0;
+    text-decoration: none;
+    font-size: 14px;
+}
+.account-menu-link:hover, .account-logout-btn:hover { color: #b35b00; }

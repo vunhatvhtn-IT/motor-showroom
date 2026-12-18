@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <title>Quản lý nhân viên - Motor Showroom</title>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/menu.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="css/nhanvien.css" rel="stylesheet">
+</head>
+<body class="employee-dashboard">
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="trangchu.html"><i class="fa fa-motorcycle"></i> MOTOR SHOWROOM</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon" style="filter:invert(1)"></span></button>
+            <div class="collapse navbar-collapse" id="nav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link" href="trangchu.html">Trang chủ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sanpham.html">Các dòng xe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="khuyenmai.html">Khuyến mãi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="lienhe.html">Liên hệ</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tìm hiểu thêm.html">Bảo dưỡng xe</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dangkythanhvien.html">Đăng ký thành viên VIP</a></li>
+                    
+                </ul>
+                <a class="btn btn-sm btn-light" href="giohang.html"><i class="fa fa-shopping-cart"></i></a>
+            </div>
+        </div>
+    </nav>
+    <main class="container my-4">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h2 class="employee-title mb-0">Trang quản lý nhân viên</h2>
+            <div>Xin chào, <b id="employee-current-name"></b> <button class="btn btn-outline-danger btn-sm ms-2" onclick="logoutEmployee()">Đăng xuất</button></div>
+        </div>
+        <ul class="nav nav-pills employee-tab mb-3" id="employeeTab" role="tablist">
+            <li class="nav-item"><button class="nav-link active" data-bs-toggle="pill" data-bs-target="#orders" type="button">Đơn hàng</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#products" type="button">Quản lý sản phẩm</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#members" type="button">Khách hàng thành viên</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#customers" type="button">Tài khoản khách hàng</button></li>
+            <li class="nav-item"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#revenue" type="button">Thống kê doanh thu</button></li>
+            <li class="nav-item admin-only"><button class="nav-link" data-bs-toggle="pill" data-bs-target="#employees" type="button">Cấp tài khoản nhân viên</button></li>
+        </ul>
+        <div class="tab-content">
+            <section class="tab-pane fade show active" id="orders">
+                <div class="card employee-card"><div class="card-body"><h4>Xem & xác nhận đơn hàng</h4><div class="table-responsive"><table class="table table-bordered align-middle"><thead><tr><th>Mã đơn</th><th>Khách hàng</th><th>SĐT</th><th>Sản phẩm</th><th>Tổng tiền</th><th>Ngày đặt</th><th>Trạng thái</th><th>Thao tác</th></tr></thead><tbody id="orders-body"></tbody></table></div></div></div>
+            </section>
+            <section class="tab-pane fade" id="products">
+                <div class="card employee-card mb-3"><div class="card-body"><h4>Thêm / sửa xe</h4><form id="product-form" class="row g-3"><input type="hidden" id="product-index"><div class="col-md-4"><label class="form-label">Tên xe</label><input id="product-name" class="form-control" required></div><div class="col-md-3"><label class="form-label">Giá</label><input id="product-price" type="number" class="form-control" required></div><div class="col-md-5"><label class="form-label">Đường dẫn ảnh</label><input id="product-image" class="form-control" placeholder="images/sanpham_1.png"></div><div class="col-md-4"><label class="form-label">Kho</label><select id="product-stock" class="form-select"><option value="Xe có sẵn">Xe có sẵn</option><option value="Hết hàng">Hết hàng</option></select></div><div class="col-md-8"><label class="form-label">Mô tả</label><input id="product-description" class="form-control"></div><div class="col-12"><button id="product-submit" class="btn btn-success" type="submit">Thêm xe</button></div></form></div></div>
+                <div class="card employee-card"><div class="card-body"><h4>Danh sách xe hiện tại</h4><div class="table-responsive"><table class="table table-bordered align-middle"><thead><tr><th>#</th><th>Ảnh</th><th>Tên xe</th><th>Giá</th><th>Kho</th><th>Mô tả</th><th>Thao tác</th></tr></thead><tbody id="products-body"></tbody></table></div></div></div>
+            </section>
+            <section class="tab-pane fade" id="members">
+                <div class="card employee-card"><div class="card-body"><h4>Danh sách khách hàng đăng ký thành viên</h4><div class="table-responsive"><table class="table table-bordered"><thead><tr><th>#</th><th>Họ tên</th><th>SĐT</th><th>Email</th><th>Ngày đăng ký</th><th>Thao tác</th></tr></thead><tbody id="members-body"></tbody></table></div></div></div>
+            </section>
+            <section class="tab-pane fade" id="customers">
+                <div class="card employee-card"><div class="card-body"><h4>Danh sách tài khoản khách hàng</h4><div class="table-responsive"><table class="table table-bordered"><thead><tr><th>#</th><th>Họ tên</th><th>SĐT</th><th>Email</th><th>Ngày đăng ký</th><th>Thao tác</th></tr></thead><tbody id="customers-body"></tbody></table></div></div></div>
+            </section>
+            <section class="tab-pane fade" id="revenue">
+                <div class="row g-3"><div class="col-md-4"><div class="card employee-card"><div class="card-body"><h5>Tổng doanh thu</h5><h3 id="revenue-total">0₫</h3></div></div></div><div class="col-md-4"><div class="card employee-card"><div class="card-body"><h5>Đơn đã xác nhận</h5><h3 id="revenue-count">0</h3></div></div></div><div class="col-md-4"><div class="card employee-card"><div class="card-body"><h5>Đơn chờ xác nhận</h5><h3 id="pending-count">0</h3></div></div></div></div>
+            </section>
+            <section class="tab-pane fade admin-only" id="employees">
+                <div class="card employee-card mb-3"><div class="card-body"><h4>Cấp tài khoản nhân viên</h4><p class="text-muted mb-3">Chỉ tài khoản admin được tạo tài khoản nhân viên. Nhân viên không tự đăng ký trên website.</p><form id="employee-create-form" class="row g-3"><div class="col-md-4"><label class="form-label">Tên nhân viên</label><input id="new-employee-name" class="form-control" required></div><div class="col-md-4"><label class="form-label">Email</label><input id="new-employee-email" type="email" class="form-control" required></div><div class="col-md-4"><label class="form-label">Mật khẩu</label><input id="new-employee-password" type="password" class="form-control" required></div><div class="col-12"><button class="btn btn-success" type="submit">Cấp tài khoản</button></div></form></div></div>
+                <div class="card employee-card"><div class="card-body"><h4>Danh sách tài khoản nội bộ</h4><div class="table-responsive"><table class="table table-bordered"><thead><tr><th>#</th><th>Họ tên</th><th>Email</th><th>Quyền</th><th>Ngày tạo</th><th>Thao tác</th></tr></thead><tbody id="employees-body"></tbody></table></div></div></div>
+            </section>
+        </div>
+    </main>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/nhanvien.js"></script>
+    <script src="js/trangthai_taikhoan.js"></script>
+</body>
+</html>

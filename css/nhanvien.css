@@ -1,0 +1,10 @@
+
+body { background:#f6f2ee; }
+.employee-card { border:0; border-radius:16px; box-shadow:0 8px 24px rgba(0,0,0,.08); }
+.employee-title { color:#4b2e1e; font-weight:700; }
+.employee-tab .nav-link { color:#4b2e1e; font-weight:600; }
+.employee-tab .nav-link.active { background:#4b2e1e; color:#fff; }
+.table img { width:64px; height:48px; object-fit:cover; border-radius:8px; }
+.status-wait { color:#b45309; font-weight:700; }
+.status-ok { color:#15803d; font-weight:700; }
+.status-cancel { color:#b91c1c; font-weight:700; }
